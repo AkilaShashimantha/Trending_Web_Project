@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { FeeCalculator } from "../../../components/calculators/FeeCalculator";
 import { AdSlot } from "../../../components/ads/AdSlot";
 import {
@@ -102,7 +103,11 @@ export default function StripeFeeCalculatorPage() {
               The Merchant Fee Guide: Reverse Calculations &amp; Margin Protection
             </h2>
             <p className="mt-2 text-xs text-slate-500">
-              Authored by TaxEstimator Online Commerce Engineering &bull; Validated against current published payment schedules
+              Authored by the{" "}
+              <Link href="/about#editorial-standards" className="font-semibold text-emeraldTactile-700 underline underline-offset-2">
+                TaxEstimator Online Research Desk
+              </Link>{" "}
+              &bull; Validated against current published payment schedules
             </p>
           </header>
 

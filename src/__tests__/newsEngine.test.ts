@@ -25,9 +25,9 @@ describe("News Desk Engine & Data Model Tests", () => {
     });
   });
 
-  it("verifies all 5 required core slugs exist and all slugs are unique kebab-case", () => {
+  it("verifies all required core slugs exist, duplicate bracket slug is consolidated, and all slugs are unique kebab-case", () => {
     const requiredSlugs = [
-      "2025-2026-irs-tax-brackets-freelancers",
+      "2026-irs-tax-brackets-standard-deduction-freelancers",
       "fed-rate-decision-hysa-wealth-impact",
       "stripe-paypal-merchant-fee-hikes-how-to-pass-fees",
       "irs-form-1099k-threshold-rules-guide",
@@ -44,6 +44,7 @@ describe("News Desk Engine & Data Model Tests", () => {
     requiredSlugs.forEach((reqSlug) => {
       expect(slugSet.has(reqSlug)).toBe(true);
     });
+    expect(slugSet.has("2025-2026-irs-tax-brackets-freelancers")).toBe(false);
   });
 
   it("enforces unified TaxEstimator Online branding, honest research-desk authorship, post-launch dates, and article visuals", () => {
@@ -96,10 +97,11 @@ describe("News Desk Engine & Data Model Tests", () => {
     });
   });
 
-  it("ensures all primary sources have valid HTTPS URLs and accredited names", () => {
+  it("ensures all primary sources have valid HTTPS URLs, accredited names, and no broken IRS 1099-K URL", () => {
     newsArticles.forEach((article) => {
       expect(article.primarySource.name.length).toBeGreaterThan(5);
       expect(article.primarySource.url).toMatch(/^https:\/\/.+/);
+      expect(article.primarySource.url).not.toContain("tax-professionals/understanding-your-form-1099-k");
     });
   });
 

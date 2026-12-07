@@ -234,7 +234,27 @@ export default function AboutPage() {
               <Link href="/contact" className="font-semibold text-emeraldTactile-700 underline underline-offset-2">
                 Contact &amp; Editorial Corrections Page
               </Link>{" "}
-              or by emailing <code className="font-mono text-spruce-800">editorial@taxestimator.online</code>.
+              or by emailing <code className="font-mono text-spruce-800">editorial@taxestimator.online</code>. General support inquiries are handled at{" "}
+              <code className="font-mono text-spruce-800">support@taxestimator.online</code> and privacy/data requests at{" "}
+              <code className="font-mono text-spruce-800">privacy@taxestimator.online</code>.
+            </li>
+            <li>
+              <strong>Ad-Supported Free Access &amp; Revenue Model:</strong> TaxEstimator Online provides all calculators and research briefs free of charge without paywalls or registration gates, funded by Google AdSense programmatic advertising when enabled (declared via{" "}
+              <Link href="/ads.txt" className="font-semibold text-emeraldTactile-700 underline underline-offset-2">
+                ads.txt
+              </Link>
+              ) and governed by our{" "}
+              <Link href="/privacy" className="font-semibold text-emeraldTactile-700 underline underline-offset-2">
+                Privacy Policy
+              </Link>{" "}
+              and{" "}
+              <Link href="/disclaimer" className="font-semibold text-emeraldTactile-700 underline underline-offset-2">
+                Financial Disclaimer
+              </Link>
+              .
+            </li>
+            <li>
+              <strong>Scheduled Maintenance Cadence:</strong> Statutory federal brackets, state tax rates, Social Security wage caps, and merchant processor fee tables are audited whenever the IRS, SSA, Federal Reserve, or state revenue agencies publish official revisions, and reviewed on a regular monthly cycle.
             </li>
           </ul>
         </section>

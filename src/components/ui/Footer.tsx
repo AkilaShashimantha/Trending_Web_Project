@@ -82,10 +82,10 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  href="/news/2025-2026-irs-tax-brackets-freelancers"
+                  href="/news/2026-irs-tax-brackets-standard-deduction-freelancers"
                   className="hover:text-emeraldTactile-300 transition-colors line-clamp-1"
                 >
-                  2025/26 IRS Brackets
+                  2026 IRS Tax Brackets
                 </Link>
               </li>
               <li>

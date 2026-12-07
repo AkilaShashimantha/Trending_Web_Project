@@ -130,7 +130,11 @@ export default function FreelanceTaxEstimatorPage() {
               The Comprehensive Guide to 1099 Taxes, Schedule SE &amp; Write-offs
             </h2>
             <p className="mt-2 text-xs text-slate-500">
-              Authored by the TaxEstimator Online Editorial Board &bull; Reviewed against IRS Rev. Proc. 2025-32, Publication 334 &amp; Form 1040-ES Guidelines
+              Authored by the{" "}
+              <Link href="/about#editorial-standards" className="font-semibold text-emeraldTactile-700 underline underline-offset-2">
+                TaxEstimator Online Research Desk
+              </Link>{" "}
+              &bull; Reviewed against IRS Rev. Proc. 2025-32, Publication 334 &amp; Form 1040-ES Guidelines
             </p>
           </header>
 
@@ -190,19 +194,19 @@ export default function FreelanceTaxEstimatorPage() {
                   <tr>
                     <td className="p-3 font-sans font-semibold text-slate-900">Standard Deduction (Single / MFS)</td>
                     <td className="p-3">$14,600</td>
-                    <td className="p-3">$15,000</td>
+                    <td className="p-3">$15,000 ($15,750 OBBBA)</td>
                     <td className="p-3 font-bold text-spruce-800">$16,100</td>
                   </tr>
                   <tr>
                     <td className="p-3 font-sans font-semibold text-slate-900">Standard Deduction (Married Joint)</td>
                     <td className="p-3">$29,200</td>
-                    <td className="p-3">$30,000</td>
+                    <td className="p-3">$30,000 ($31,500 OBBBA)</td>
                     <td className="p-3 font-bold text-spruce-800">$32,200</td>
                   </tr>
                   <tr>
                     <td className="p-3 font-sans font-semibold text-slate-900">Standard Deduction (Head of Household)</td>
                     <td className="p-3">$21,900</td>
-                    <td className="p-3">$22,500</td>
+                    <td className="p-3">$22,500 ($23,625 OBBBA)</td>
                     <td className="p-3 font-bold text-spruce-800">$24,150</td>
                   </tr>
                   <tr>

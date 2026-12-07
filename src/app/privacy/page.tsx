@@ -23,7 +23,7 @@ export default function PrivacyPage() {
           Privacy Policy &amp; Cookie Disclosure
         </h1>
         <p className="mt-2 text-xs text-slate-500 font-mono">
-          Last Updated: November 2026 &bull; Compliant with Google AdSense, GDPR &amp; CCPA
+          Last Updated: December 2026 &bull; Compliant with Google AdSense, GDPR &amp; CCPA
         </p>
       </div>
 

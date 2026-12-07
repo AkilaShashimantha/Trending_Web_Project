@@ -23,7 +23,7 @@ export default function DisclaimerPage() {
           Financial &amp; Tax Disclaimer
         </h1>
         <p className="mt-2 text-xs text-slate-500 font-mono">
-          Last Updated: November 2026 &bull; Published for User Protection
+          Last Updated: December 2026 &bull; Published for User Protection
         </p>
       </div>
 

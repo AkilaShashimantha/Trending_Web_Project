@@ -695,4 +695,276 @@ export const ADDITIONAL_NEWS_ARTICLES: NewsArticle[] = [
       },
     ],
   },
+  {
+    slug: "year-end-1099-tax-moves-before-december-31-2026",
+    title: "Year-End 1099 Tax Moves Before December 31, 2026: Solo 401(k), Section 179 & Safe Harbor Checklist",
+    headline: "Year-End 1099 Tax Checklist Before December 31, 2026: Cutoffs That Cannot Wait Until April",
+    summary:
+      "Most 1099 tax planning windows lock permanently at midnight on December 31—including Solo 401(k) plan establishment and employee deferral elections, Section 179 placed-in-service equipment purchases, cash-basis expense acceleration, and Q4 Safe Harbor calibration.",
+    publishedAt: "2026-12-02T09:00:00Z",
+    updatedAt: "2026-12-06T09:00:00Z",
+    category: "Tax Deductions",
+    tags: ["Year-End Tax Planning", "December 31 Cutoff", "Solo 401k", "Section 179", "Cash Basis"],
+    readTime: "9 min read",
+    featured: false,
+    author: RESEARCH_DESK_AUTHOR,
+    primarySource: {
+      name: "IRS Publication 334 (Tax Guide for Small Business) & IRC § 451 / § 179 Cash-Basis Rules",
+      url: "https://www.irs.gov/publications/p334",
+    },
+    image: "https://taxestimator.online/news/year-end-1099-tax-moves-before-december-31-2026/opengraph-image",
+    visual: {
+      src: "/images/guides/schedule-c-deductions.svg",
+      alt: "Comparison chart of Schedule C year-end deductions vs Schedule 1 retirement adjustments for 1099 tax savings",
+      caption: "Schedule C deductions executed before December 31 reduce both 15.3% SE tax and ordinary income tax simultaneously.",
+    },
+    relatedTool: {
+      href: "/tools/freelance-tax-estimator",
+      name: "1099 Freelance Tax Estimator",
+      ctaText: "Model Your December 31 Tax Cuts",
+      description:
+        "Test how year-end Schedule C gear purchases, Solo 401(k) contributions, and HSA deposits affect your 2026 federal, SE, and state tax liability.",
+    },
+    personaExample: {
+      personaName: "Devon",
+      title: "Independent Technical Product Manager (Single, North Carolina 3.99% Flat Tax)",
+      scenario:
+        "By December 10, 2026, Devon sits at $226,000 gross 1099-NEC revenue and $14,000 in Schedule C expenses ($212,000 net profit)—pushing him partially into the Section 199A QBI phase-out above $201,750. Before December 31, he executes a $4,800 Section 179 workstation upgrade, prepays $1,800 in annual SaaS contracts, opens a Solo 401(k) with a $24,500 employee deferral election, and tops up his HSA by $4,400.",
+      breakdown: [
+        {
+          label: "Pre-Action 2026 Net Schedule C Profit",
+          value: "$212,000.00",
+          detail: "Before December 31 gear and software acceleration",
+        },
+        {
+          label: "December Schedule C Reductions (Sec. 179 + Annual SaaS)",
+          value: "-$6,600.00",
+          detail: "Lowers net profit to $205,400 and reduces 15.3%/2.9% SE tax directly",
+        },
+        {
+          label: "Above-the-Line Deferrals (Solo 401k + HSA)",
+          value: "-$28,900.00",
+          detail: "$24,500 employee Solo 401(k) deferral + $4,400 individual 2026 HSA cap",
+        },
+        {
+          label: "Schedule SE Tax Saved",
+          value: "+$948.92",
+          detail: "Saved across Social Security cap margin & 2.9% uncapped Medicare on $6,600 Schedule C cut",
+        },
+        {
+          label: "Section 199A QBI & Bracket Compression Savings",
+          value: "+$7,942.00",
+          detail: "Pulls taxable income safely below $201,750 full-QBI ceiling and out of the 32% bracket",
+        },
+        {
+          label: "North Carolina State Tax Saved (3.99%)",
+          value: "+$1,416.45",
+          detail: "3.99% flat state tax saved across $35,500 combined Schedule C & AGI reduction",
+        },
+        {
+          label: "Total 2026 Tax Liability Reduced Before Dec 31",
+          value: "+$10,307.37",
+          detail: "Immediate April 2027 tax reduction locked in prior to midnight December 31",
+        },
+      ],
+      bottomLine:
+        "Executing $35,500 in legitimate year-end equipment, SaaS, Solo 401(k), and HSA moves before December 31 saves Devon $10,307.37 in 2026 taxes—and pulls his taxable income back below the $201,750 Section 199A full-eligibility cliff.",
+    },
+    sections: [
+      {
+        id: "hard-december-31-vs-april-15-deadlines",
+        title: "December 31 Hard Cutoffs vs. Actions You Can Still Take Until April 15",
+        content:
+          "Because almost all 1099 freelancers operate on the cash method of accounting under IRC § 446, income is taxable in the calendar year you actually or constructively receive it, and expenses are deductible in the year you actually pay them. Confusing December 31 statutory deadlines with April 15 tax-day funding windows is one of the costliest mistakes solopreneurs make.\n\nWhile SEP-IRA contributions and HSA deposits can be funded up to the April 15 filing deadline, Schedule C hardware purchases, charitable donations, business software prepayments, and—crucially—the formal written election to make employee salary deferrals into a Solo 401(k) require execution on or before December 31.",
+        table: {
+          caption: "2026 Tax Year Deadlines: December 31 Lockout vs. April 15 Window",
+          headers: ["Tax Planning Action", "Hard Statutory Deadline", "Cash-Basis Requirement", "Tax Impact"],
+          rows: [
+            ["Solo 401(k) Plan Adoption & Deferral Election", "December 31, 2026", "Signed plan document & election before Jan 1", "Up to $24,500 employee deferral"],
+            ["Section 179 Equipment & Laptop Purchases", "December 31, 2026", "Purchased AND placed in service by Dec 31", "Reduces 15.3% SE + income tax"],
+            ["12-Month SaaS / Insurance Prepayments", "December 31, 2026", "Paid before Dec 31 (12-month rule)", "Accelerates Schedule C deduction"],
+            ["SEP-IRA / Solo 401(k) Employer Contribution", "April 15, 2027 (or Oct 15 w/ ext.)", "Cash transfer prior to tax return due date", "Up to 20% net SE / $72,000 total cap"],
+            ["HSA & Traditional IRA Funding", "April 15, 2027", "Designated for Tax Year 2026", "Up to $4,400 self-only HSA"],
+          ],
+        },
+      },
+      {
+        id: "placed-in-service-and-12-month-rule",
+        title: "Section 179 'Placed-in-Service' Rules & The IRS 12-Month Prepayment Rule",
+        content:
+          "Ordering a $4,500 MacBook Pro on December 30 with delivery scheduled for January 4 does NOT qualify for a 2026 Section 179 deduction. Under IRS Publication 946, depreciable equipment must be both paid for and physically delivered and ready for business use ('placed in service') on or before December 31.\n\nFor recurring business expenses such as professional liability insurance, cloud hosting, domain renewals, or annual accounting subscriptions, Treasury Regulation § 1.263(a)-4(f) permits cash-basis businesses to deduct prepaid expenses in full in the year paid—provided the right or benefit does not extend beyond the earlier of 12 months after the first date you realize the benefit or the end of the tax year following the year of payment.",
+        keyPoints: [
+          "Keep shipping and setup receipts proving year-end hardware arrived and entered service on or before December 31.",
+          "Charging a legitimate business expense to a business credit card on December 31 counts as paid in 2026 even if the card statement settles in January.",
+          "Never buy unneeded gear purely for a tax write-off: a 30% tax shield still costs 70 cents out of pocket.",
+        ],
+      },
+      {
+        id: "constructive-receipt-and-q4-safe-harbor",
+        title: "Constructive Receipt Rules & The January 15 Form 1040-ES True-Up",
+        content:
+          "Under IRS constructive receipt doctrine (Treas. Reg. § 1.451-2), you cannot defer income simply by leaving an already-received check unopened in your mailbox or delaying a Stripe transfer until January 2. However, if you have not yet completed milestone billing, issuing late-December invoices on Net-15 or Net-30 terms—so payment is genuinely due and received in January—legitimately shifts revenue recognition into the next tax year when cash-basis clients pay in January.\n\nFinally, before closing December, review your year-to-date Form 1040-ES payments against both 90% of your 2026 projected tax and 100%/110% of your 2025 total tax using the [1099 Freelance Tax Estimator](/tools/freelance-tax-estimator). If you fell short earlier in the year, increasing W-2 withholding on a spouse's or day-job final December paycheck is treated by the IRS as paid evenly throughout the year—eliminating quarterly underpayment interest.",
+      },
+      {
+        id: "january-1099-nec-vendor-readiness",
+        title: "Collecting W-9s Before January 31 Form 1099-NEC Deadlines",
+        content:
+          "If your business paid any unincorporated freelancer, designer, bookkeeper, or attorney $600 or more via check, ACH, or wire during 2026 (note: payments made by credit card or third-party networks like Stripe/PayPal are reported by the processor on Form 1099-K instead), you must file Form 1099-NEC with the IRS and furnish copies to recipients by January 31 (or the next business day). Collecting signed IRS Form W-9s in December avoids scrambling in late January and protects your Schedule C contractor-labor deduction from IRS backup-withholding penalties.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do I have to fund my entire Solo 401(k) by December 31?",
+        answer:
+          "No, only the written plan adoption and your employee salary deferral election must be signed by December 31. For sole proprietors and single-member LLCs, the actual cash deposit for both employee deferrals and employer profit-sharing contributions can generally be funded up to your Form 1040 filing deadline (April 15, or October 15 with a timely extension).",
+      },
+      {
+        question: "Does paying a business expense by credit card on December 31 count for 2026?",
+        answer:
+          "Yes. Under IRS cash-basis accounting rules, expenses charged to a credit card are deductible in the calendar year the charge is incurred (December 31, 2026), even if you pay the credit card bill in January 2027—provided the underlying item or service meets ordinary-and-necessary / 12-month prepayment rules.",
+      },
+      {
+        question: "When should I accelerate expenses into December vs. defer them to January?",
+        answer:
+          "Accelerate Schedule C deductions into 2026 if your 2026 income sits near a higher marginal bracket (e.g., 32%+) or just above the $201,750 / $403,500 Section 199A QBI phase-out threshold. Defer deductible spending into January if you expect significantly higher freelance income and marginal tax rates next year.",
+      },
+      {
+        question: "Do I issue a Form 1099-NEC if I paid a subcontractor via credit card or PayPal?",
+        answer:
+          "No. IRS Form 1099-NEC instructions exclude payments settled via credit card, debit card, or third-party payment networks (such as PayPal or Stripe Commercial), because the payment settlement entity is responsible for any applicable Form 1099-K reporting.",
+      },
+    ],
+  },
+  {
+    slug: "freelance-business-bank-account-and-bookkeeping-audit-trail-2026",
+    title: "IRS Publication 583 Bookkeeping & Business Banking Setup for 1099 Freelancers (2026 Guide)",
+    headline: "How to Build an Audit-Proof 1099 Bookkeeping Trail & Business Banking System Under IRS Pub. 583",
+    summary:
+      "Commingling personal groceries with Schedule C expenses is the fastest way to lose deductions in an IRS correspondence exam or pierce LLC liability protection. Learn IRS Publication 583 substantiation rules, 1099-NEC/1099-K ledger reconciliation, and 3-to-6-year record retention standards.",
+    publishedAt: "2026-12-05T09:00:00Z",
+    updatedAt: "2026-12-06T09:30:00Z",
+    category: "Business Structure",
+    tags: ["IRS Publication 583", "Business Banking", "Schedule C Audit", "Bookkeeping", "LLC Compliance"],
+    readTime: "8 min read",
+    featured: false,
+    author: RESEARCH_DESK_AUTHOR,
+    primarySource: {
+      name: "IRS Publication 583 (Starting a Business and Keeping Records) & IRC § 6001",
+      url: "https://www.irs.gov/publications/p583",
+    },
+    image: "https://taxestimator.online/news/freelance-business-bank-account-and-bookkeeping-audit-trail-2026/opengraph-image",
+    visual: {
+      src: "/images/guides/entity-scorp-breakeven.svg",
+      alt: "Business structure and S-Corp vs sole proprietor financial governance comparison chart",
+      caption: "Clean entity banking separation protects both LLC liability shields and Schedule C / Form 1120-S tax deductions.",
+    },
+    relatedTool: {
+      href: "/tools/freelance-tax-estimator",
+      name: "1099 Freelance Tax Estimator",
+      ctaText: "Model Your Reconciled Schedule C Profit",
+      secondaryHref: "/tools/hysa-compound-calculator",
+      secondaryCtaText: "Model Your Tax Reserve HYSA Yield",
+      description:
+        "Convert clean Schedule C revenue and expense ledgers into exact quarterly 1040-ES obligations and real after-tax reserve yield.",
+    },
+    personaExample: {
+      personaName: "Nadia",
+      title: "Independent Brand Strategist & Single-Member LLC Owner",
+      scenario:
+        "Nadia previously deposited $118,000 of client Stripe and ACH revenue into her personal checking account and bought flights, software, and personal groceries on one debit card. After transitioning to a dedicated business checking + HYSA reserve setup in 2026, she reconciles her annual gross receipts and documentation cleanly.",
+      breakdown: [
+        {
+          label: "Gross Deposits + Merchant Fees (1099-K & 1099-NEC)",
+          value: "$118,000.00",
+          detail: "Matched across Stripe Balance Summary, ACH invoices, and Schedule C Line 1",
+        },
+        {
+          label: "Documented Business Expenses (Zero Commingling)",
+          value: "-$19,400.00",
+          detail: "Separated on dedicated business card with itemized vendor PDFs attached",
+        },
+        {
+          label: "Uncaptured Receipts Recovered vs. Prior Year",
+          value: "+$4,150.00",
+          detail: "Software renewals & client travel previously missed inside personal bank noise",
+        },
+        {
+          label: "Net Schedule C Tax Savings from Recovered Write-Offs",
+          value: "+$1,458.00",
+          detail: "~35.1% combined SECA, federal, and state savings on verified expenses",
+        },
+        {
+          label: "Monthly Bookkeeping Close Time",
+          value: "25 min / month",
+          detail: "Down from 18 hours of spreadsheet reconstruction every April",
+        },
+      ],
+      bottomLine:
+        "Separating business banking and attaching itemized receipts under IRS Publication 583 standards recovered $4,150 in overlooked Schedule C deductions ($1,458 in tax savings) while creating a clean audit trail.",
+    },
+    sections: [
+      {
+        id: "irs-pub-583-substantiation-rules",
+        title: "What IRS Publication 583 Actually Requires to Substantiate Deductions",
+        content:
+          "Under Internal Revenue Code § 6001 and IRS Publication 583, a bank statement line or credit card charge alone is NOT sufficient proof of a tax deduction. If the IRS audits a Schedule C line item—especially travel, meals (50% deductible), home office expenses, or mixed-use electronics—the examiner wants two independent pieces of evidence: proof of payment (bank/card statement or canceled check) AND documentary proof of the business purpose (an itemized vendor invoice or receipt showing date, vendor, amount, and item description).\n\nMaintaining a dedicated business checking account and dedicated business credit card ensures that 100% of business transactions sit in one clean feed rather than buried inside personal Amazon, grocery, and streaming charges.",
+        keyPoints: [
+          "Bank or credit card statements prove you paid; itemized vendor invoices prove what you bought and why it was business-related.",
+          "Under IRC § 274(d), business travel, mileage logs, and client meals require contemporaneous dates, destinations, and business purpose notes.",
+          "Scanned digital PDFs and legible cloud receipt archives are fully accepted by the IRS under Rev. Proc. 97-22.",
+        ],
+      },
+      {
+        id: "llc-veil-piercing-and-commingling",
+        title: "Why Commingling Funds Threatens Single-Member LLC Liability Protection",
+        content:
+          "Although a single-member LLC is treated as a 'disregarded entity' by default for federal income tax purposes (reporting on Form 1040 Schedule C), legally it exists to separate business liabilities from your personal home and savings. Courts evaluating whether to 'pierce the corporate veil' in a commercial dispute specifically examine whether the owner respected corporate formalities—starting with separate business bank accounts, clear owner-draw transfers, and invoices issued in the LLC's legal name.\n\nEven if you operate as an unincorporated sole proprietor without an LLC, opening a dedicated checking account under your legal name or registered DBA isolates your Schedule C profit-and-loss ledger and makes quarterly reserve transfers effortless.",
+      },
+      {
+        id: "record-retention-statute-of-limitations",
+        title: "How Long to Keep Tax Returns, 1099s, and Receipts (3 vs. 6 vs. 7 Years)",
+        content:
+          "IRS Publication 583 ties record retention periods directly to the federal statute of limitations for tax assessment and asset depreciation. Keeping cloud backups organized by tax year prevents panic if a state revenue department or IRS notice arrives years later.",
+        table: {
+          caption: "IRS Record Retention Schedule for Freelancers & Solopreneurs",
+          headers: ["Document Category", "Minimum Retention Window", "Governing Rule / Rationale"],
+          rows: [
+            ["Filed Tax Returns (Form 1040, Sch. C, SE) & 1099s", "7 years (returns indefinitely)", "Covers standard 3-yr, 6-yr, and bad-debt windows"],
+            ["General Business Receipts & Bank Statements", "3 years from filing date", "Standard IRS audit period (IRC § 6501(a))"],
+            ["Records if Gross Income Underreported >25%", "6 years from filing date", "Extended 6-year statute (IRC § 6501(e))"],
+            ["Section 179 / Depreciable Asset Invoices", "Life of asset + 3 years", "Proves basis upon sale, disposal, or recapture"],
+            ["State Sales / Franchise & Local Tax Filings", "4 to 7 years", "Many states (e.g., CA FTB) maintain 4-year audit windows"],
+          ],
+        },
+      },
+      {
+        id: "monthly-1099-reconciliation-workflow",
+        title: "The Monthly 25-Minute Ledger Close & 1099-K / 1099-NEC Reconciliation",
+        content:
+          "Wait until March to categorize 12 months of transactions and you will inevitably miss deductible subscriptions or misclassify gross Stripe payouts. Instead, close your books once a month on the 1st business day: reconcile bank feeds, log gross invoice amounts separately from processor fees (so your gross revenue matches future Form 1099-K Box 1a reports), sweep your target tax percentage into a reserve HYSA or T-Bill vault ([model net reserve yield here](/tools/hysa-compound-calculator)), and verify cumulative net profit inside the [1099 Freelance Tax Estimator](/tools/freelance-tax-estimator).",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I use a separate personal checking account as a sole proprietor instead of a formal business bank account?",
+        answer:
+          "Yes, unincorporated sole proprietors can legally use a separate checking account dedicated strictly to business inflows and outflows, though many commercial banks' personal account terms restrict high-volume merchant payouts. If you have formed an LLC or S-Corp, you should always open a true business checking account under the entity's EIN.",
+      },
+      {
+        question: "Does the IRS accept digital scans or PDF receipts instead of paper?",
+        answer:
+          "Yes. Under IRS Revenue Procedure 97-22, electronic storage systems that accurately reproduce legible original receipts—such as cloud folders indexed by year and vendor—satisfy federal substantiation rules, allowing you to discard faded thermal paper receipts after verifying the scan.",
+      },
+      {
+        question: "How do I pay myself from a single-member LLC without breaking my bookkeeping trail?",
+        answer:
+          "Transfer funds from your Business Operating Checking account to your Personal Checking account labeled clearly as an 'Owner Draw' or 'Member Distribution'. Owner draws are not deductible business expenses on Schedule C—you are taxed on net business profit—so keeping draws clearly labeled prevents double-counting or expense inflation.",
+      },
+      {
+        question: "Why must I record gross Stripe/PayPal invoices instead of just net bank deposits?",
+        answer:
+          "Payment processors report gross payment volume in Box 1a of Form 1099-K before subtracting transaction fees. Recording gross receipts on Schedule C Line 1 and deducting merchant fees separately on Line 10 keeps your return aligned with IRS automated 1099-matching systems.",
+      },
+    ],
+  },
 ];

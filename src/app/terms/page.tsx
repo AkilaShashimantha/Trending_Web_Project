@@ -22,7 +22,7 @@ export default function TermsPage() {
           Terms of Service
         </h1>
         <p className="mt-2 text-xs text-slate-500 font-mono">
-          Effective: November 2026 &bull; Last Updated: November 2026
+          Effective: November 2026 &bull; Last Updated: December 2026
         </p>
       </div>
 

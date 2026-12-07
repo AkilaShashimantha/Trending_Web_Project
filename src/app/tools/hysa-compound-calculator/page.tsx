@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { HysaCalculator } from "../../../components/calculators/HysaCalculator";
 import { AdSlot } from "../../../components/ads/AdSlot";
 import {
@@ -102,7 +103,11 @@ export default function HysaCompoundCalculatorPage() {
               The Real Purchasing Power Manual: Compounding, Taxes &amp; Inflation
             </h2>
             <p className="mt-2 text-xs text-slate-500">
-              Authored by TaxEstimator Online Wealth Research &bull; Macroeconomic modeling based on Federal Reserve &amp; BLS CPI data
+              Authored by the{" "}
+              <Link href="/about#editorial-standards" className="font-semibold text-emeraldTactile-700 underline underline-offset-2">
+                TaxEstimator Online Research Desk
+              </Link>{" "}
+              &bull; Macroeconomic modeling based on Federal Reserve &amp; BLS CPI data
             </p>
           </header>
 

@@ -15,7 +15,7 @@ const RAW_ARTICLES: NewsArticle[] = [
     summary:
       "Under IRS Revenue Procedure 2025-32 and the One, Big, Beautiful Bill Act (P.L. 119-21), the 2026 standard deduction rises to $16,100 ($32,200 joint), Section 199A QBI becomes permanent with wider phase-out bands, and the Social Security wage base hits $184,500.",
     publishedAt: "2026-11-17T08:00:00Z",
-    updatedAt: "2026-11-22T10:00:00Z",
+    updatedAt: "2026-12-06T10:00:00Z",
     category: "IRS Regulations",
     tags: ["2026 Tax Brackets", "Rev. Proc. 2025-32", "OBBBA", "Social Security Cap", "Section 199A"],
     readTime: "9 min read",
@@ -129,6 +129,30 @@ const RAW_ARTICLES: NewsArticle[] = [
           "Medicare tax (2.9%) applies to all SE earnings above $400 with no upper income cap.",
           "W-2 wages apply toward the $184,500 cap before Schedule SE earnings.",
         ],
+      },
+      {
+        id: "2024-vs-2025-obbba-reconciliation",
+        title: "2024 vs. 2025 Bracket Reconciliation & Retroactive OBBBA Standard Deduction Lifts",
+        content:
+          "When amending 2025 filings or calibrating prior-year Safe Harbor thresholds against 2024, freelancers must account for both IRS Revenue Procedure 2024-40's ~2.8% inflation widening and the mid-year retroactive boost enacted under Public Law 119-21 (OBBBA).\n\nUnder Rev. Proc. 2024-40, the 2025 standard deduction initially stepped up from $14,600 to $15,000 for Single filers ($30,000 Joint). OBBBA subsequently raised 2025 retroactively to $15,750 Single, $23,625 Head of Household, and $31,500 Married Filing Jointly—before Rev. Proc. 2025-32 indexed 2026 to $16,100 / $24,150 / $32,200. Meanwhile, the Social Security wage base climbed from $168,600 (2024) to $176,100 (2025) and $184,500 (2026), and 2025 QBI phase-out thresholds sat at $197,300 Single ($394,600 Joint) with the narrower $50,000/$100,000 phase-out bands.",
+        keyPoints: [
+          "2025 Standard Deduction: $15,000 baseline (Rev. Proc. 2024-40), retroactively raised to $15,750 Single ($31,500 Joint) by OBBBA.",
+          "2025 Social Security wage cap stood at $176,100 (up +$7,500 from 2024's $168,600 before reaching $184,500 in 2026).",
+          "Prior-year Form 1040 Line 24 Safe Harbor relies on your final 2025 liability (100%, or 110% if 2025 AGI exceeded $150,000).",
+        ],
+        table: {
+          caption: "2024 vs. 2025 Federal Income Tax Marginal Brackets (Single Filers)",
+          headers: ["Marginal Tax Rate", "2024 Taxable Income Bracket", "2025 Taxable Income Bracket", "Bracket Width Expansion"],
+          rows: [
+            ["10%", "$0 to $11,600", "$0 to $11,925", "+$325 sheltered at 10%"],
+            ["12%", "$11,600 to $47,150", "$11,925 to $48,475", "+$1,000 widened"],
+            ["22%", "$47,150 to $100,525", "$48,475 to $103,350", "+$1,500 widened"],
+            ["24%", "$100,525 to $191,950", "$103,350 to $197,300", "+$2,525 widened"],
+            ["32%", "$191,950 to $243,725", "$197,300 to $250,525", "+$1,450 widened"],
+            ["35%", "$243,725 to $609,350", "$250,525 to $626,350", "+$10,200 widened"],
+            ["37%", "Over $609,350", "Over $626,350", "+$17,000 ceiling lift"],
+          ],
+        },
       },
       {
         id: "calibrating-2026-estimated-payments",
@@ -1408,158 +1432,6 @@ const RAW_ARTICLES: NewsArticle[] = [
     ],
   },
   {
-    slug: "2025-2026-irs-tax-brackets-freelancers",
-    title: "IRS 2024 vs. 2025 Tax Brackets & Retroactive OBBBA Reconciliation for Freelancers",
-    headline: "Reconciling 2024 vs. 2025 IRS Freelance Brackets & Retroactive OBBBA Deduction Lifts",
-    summary:
-      "When amending 2025 filings or benchmarking prior-year IRS Safe Harbor taxes against 2024, freelancers must factor in both Rev. Proc. 2024-40's 2.8% bracket expansion and Public Law 119-21 (OBBBA)'s retroactive 2025 standard deduction boost to $15,750 Single ($31,500 Joint).",
-    publishedAt: "2026-11-03T09:00:00Z",
-    updatedAt: "2026-11-18T10:00:00Z",
-    category: "IRS Regulations",
-    tags: ["2025 Tax Brackets", "2024 vs 2025 Reconciliation", "Schedule SE", "QBI Deduction", "OBBBA"],
-    readTime: "8 min read",
-    featured: false,
-    author: RESEARCH_DESK_AUTHOR,
-    primarySource: {
-      name: "IRS Revenue Procedure 2024-40 (Tax Inflation Adjustments for Tax Year 2025)",
-      url: "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2025",
-    },
-    image: "https://taxestimator.online/news/2025-2026-irs-tax-brackets-freelancers/opengraph-image",
-    visual: {
-      src: "/images/guides/irs-brackets-2026.svg",
-      alt: "Multi-year 2024 vs 2025 vs 2026 IRS Standard Deduction and Social Security Wage Base comparison chart",
-      caption: "Tracking the 2024 to 2025 retroactive OBBBA standard deduction boost ($14,600 → $15,750) before 2026 indexing ($16,100).",
-    },
-    relatedTool: {
-      href: "/tools/freelance-tax-estimator",
-      name: "1099 Freelance Tax Estimator",
-      ctaText: "Model Your 2025 & 2026 Tax Liability",
-      description:
-        "Compare your 2024, 2025, and 2026 tax liability across Schedule SE, Section 199A QBI deduction, and quarterly 1040-ES vouchers.",
-    },
-    personaExample: {
-      personaName: "Alex",
-      title: "Freelance Senior Full-Stack Developer",
-      scenario:
-        "Alex files as Single and projects $120,000 in gross 1099 revenues with $15,000 in qualifying ordinary business expenses, resulting in $105,000 net business profit for both 2024 and 2025.",
-      breakdown: [
-        {
-          label: "Net Business Profit",
-          value: "$105,000.00",
-          detail: "Gross income minus Schedule C deductible expenses",
-        },
-        {
-          label: "Schedule SE Tax (15.3% on 92.35%)",
-          value: "$14,836.78",
-          detail: "Unchanged rate, half ($7,418.39) deducted above-the-line for AGI",
-        },
-        {
-          label: "2025 Standard Deduction (Rev. Proc. 2024-40 / OBBBA)",
-          value: "$15,000.00 ($15,750 post-OBBBA)",
-          detail: "Initially $15,000 (up +$400 vs. 2024); OBBBA later lifted 2025 to $15,750",
-        },
-        {
-          label: "Section 199A QBI Deduction (20%)",
-          value: "$19,516.32",
-          detail: "Full 20% applies; income is well below the $197,300 phase-out ceiling",
-        },
-        {
-          label: "2024 Federal Income Tax Liability",
-          value: "$8,542.50",
-          detail: "Based on 2024 tax year marginal brackets",
-        },
-        {
-          label: "2025 Federal Income Tax Liability (Baseline Brackets)",
-          value: "$7,914.00",
-          detail: "Reflects expanded bracket thresholds and higher standard deduction",
-        },
-        {
-          label: "Net Annual Federal Savings",
-          value: "+$628.50 (+$793.50 w/ OBBBA)",
-          detail: "Direct cash kept in pocket due to 2025 bracket widening and OBBBA boost",
-        },
-      ],
-      bottomLine:
-        "By taking advantage of the widened 12% and 22% bracket limits plus the higher standard deduction, Alex keeps an extra $628.50 under Rev. Proc. 2024-40—and an extra $165 once OBBBA retroactively boosted the 2025 single standard deduction to $15,750.",
-    },
-    sections: [
-      {
-        id: "bracket-expansion-overview",
-        title: "The 2.8% Inflation Adjustment & OBBBA Mid-Year Standard Deduction Boost",
-        content:
-          "Under Internal Revenue Code Section 1(f), the IRS adjusts marginal individual income tax brackets annually using C-CPI-U. For Tax Year 2025, IRS Revenue Procedure 2024-40 widened brackets by roughly 2.8% across the board—before Public Law 119-21 (OBBBA, enacted July 4, 2025) added an extra mid-year boost raising the 2025 standard deduction to $15,750 Single ($31,500 Married Filing Jointly, $23,625 Head of Household).\n\nFor 2026 planning, see our updated [2026 IRS Tax Brackets & Standard Deduction Guide](/news/2026-irs-tax-brackets-standard-deduction-freelancers), which details the $16,100 single standard deduction and $184,500 Social Security cap under Rev. Proc. 2025-32.",
-        keyPoints: [
-          "2025 standard deduction increased under Rev. Proc. 2024-40 ($15,000) and then retroactively raised by OBBBA to $15,750 Single ($31,500 Married Filing Jointly).",
-          "Top 37% tax rate starts at $626,350 for single filers ($751,600 married joint) in 2025.",
-          "Self-Employment tax (15.3%) remains unaffected, while the 2025 Social Security taxable wage cap stood at $176,100 (rising to $184,500 in 2026).",
-        ],
-        table: {
-          caption: "2024 vs. 2025 Federal Income Tax Marginal Brackets (Single Filers)",
-          headers: ["Marginal Tax Rate", "2024 Taxable Income Bracket", "2025 Taxable Income Bracket", "Bracket Width Expansion"],
-          rows: [
-            ["10%", "$0 to $11,600", "$0 to $11,925", "+$325 sheltered at 10%"],
-            ["12%", "$11,600 to $47,150", "$11,925 to $48,475", "+$1,000 widened"],
-            ["22%", "$47,150 to $100,525", "$48,475 to $103,350", "+$1,500 widened"],
-            ["24%", "$100,525 to $191,950", "$103,350 to $197,300", "+$2,525 widened"],
-            ["32%", "$191,950 to $243,725", "$197,300 to $250,525", "+$1,450 widened"],
-            ["35%", "$243,725 to $609,350", "$250,525 to $626,350", "+$10,200 widened"],
-            ["37%", "Over $609,350", "Over $626,350", "+$17,000 ceiling lift"],
-          ],
-        },
-      },
-      {
-        id: "section-199a-qbi-updates",
-        title: "Section 199A Qualified Business Income (QBI) Phase-Out Expansion",
-        content:
-          "The Section 199A Qualified Business Income deduction allows eligible pass-through entities (sole proprietorships, single-member LLCs, partnerships, and S-Corporations) to deduct up to 20% of their net qualified business income from federal taxable income. However, for Specified Service Trades or Businesses (SSTBs)—which include software engineers, management consultants, accountants, medical practitioners, lawyers, and performing artists—the deduction begins phasing out once taxable income exceeds statutory caps.\n\nFor 2025, single filers enjoyed full 20% QBI deductibility up to $197,300 of taxable income (up from $191,950 in 2024), phasing out completely at $247,300 ($394,600 to $494,600 married joint). Starting in 2026, OBBBA made Section 199A permanent and widened those phase-out bands to $75,000 single and $150,000 joint.",
-        keyPoints: [
-          "Single filers maintained 100% QBI deduction rights up to $197,300 in 2025 ($201,750 in 2026).",
-          "Married couples filing jointly maintained 100% QBI rights up to $394,600 in 2025 ($403,500 in 2026).",
-          "Non-SSTB businesses above the threshold claim QBI subject to W-2 wage and property limitations.",
-        ],
-      },
-      {
-        id: "social-security-wage-base-increase",
-        title: "Social Security Wage Base Hike: The 15.3% SE Tax Reality Check",
-        content:
-          "While federal income tax brackets widened in the freelancer's favor, self-employment tax creates a countervailing headwind for high earners. The Social Security Administration lifted the maximum taxable earnings limit from $168,600 in 2024 to $176,100 in 2025 (+4.45%), and subsequently to $184,500 in 2026.\n\nSelf-employed workers pay the full 12.4% Social Security tax up to this cap (15.3% total SE tax when combining the 2.9% Medicare tax). A freelancer netting at or above $176,100 in 2025 paid up to an additional $930 in Social Security tax compared to 2024, underscoring why accurate quarterly 1040-ES estimation is vital to avoid IRC § 6654 penalties.",
-        keyPoints: [
-          "2025 Social Security tax limit: $176,100 (rising to $184,500 for 2026).",
-          "Medicare tax (2.9%) remains uncapped across all earnings.",
-          "Additional Medicare Tax of 0.9% continues to apply to self-employment earnings exceeding $200,000 (single) or $250,000 (married joint).",
-        ],
-      },
-      {
-        id: "quarterly-payment-strategy",
-        title: "Quarterly Estimated Taxes: Calibrating Form 1040-ES Vouchers",
-        content:
-          "Solopreneurs remit federal taxes in four installments throughout the tax year (April, June, September, and January). To satisfy IRS Safe Harbor rules, pay at least 90% of your current year's tax liability OR 100% of your prior year's tax liability (110% if prior-year AGI exceeded $150,000).\n\nRun your exact 2024, 2025, or 2026 figures through our [1099 Freelance Tax Estimator](/tools/freelance-tax-estimator) to prevent overpaying interest-free or facing underpayment penalties.",
-      },
-    ],
-    faqs: [
-      {
-        question: "When did the 2025 IRS tax brackets and OBBBA changes apply?",
-        answer:
-          "The 2025 brackets apply to all income earned between January 1, 2025 and December 31, 2025 for returns filed in spring 2026. Public Law 119-21 (OBBBA), enacted July 4, 2025, also retroactively lifted the 2025 standard deduction to $15,750 Single ($31,500 Married Filing Jointly).",
-      },
-      {
-        question: "Does the bracket change reduce my Self-Employment tax?",
-        answer:
-          "No. The self-employment tax rate remains 15.3% (12.4% Social Security and 2.9% Medicare) applied to 92.35% of your net Schedule C profit. High earners face rising Social Security wage caps ($176,100 in 2025 and $184,500 in 2026), though deducting 50% of SE tax lowers AGI.",
-      },
-      {
-        question: "What is the 2025 vs. 2026 standard deduction for freelancers?",
-        answer:
-          "Post-OBBBA, the 2025 standard deduction is $15,750 for single filers ($31,500 joint, $23,625 head of household). For 2026 under Rev. Proc. 2025-32, it rises to $16,100 single ($32,200 joint, $24,150 head of household).",
-      },
-      {
-        question: "How do I calculate my 1040-ES quarterly vouchers?",
-        answer:
-          "Take your projected annual net business profit, compute your total projected federal income tax and self-employment tax, subtract tax credits or W-2 withholding, and divide by 4 (or match 100%/110% of prior-year tax for safe harbor).",
-      },
-    ],
-  },
-  {
     slug: "fed-rate-decision-hysa-wealth-impact",
     title: "Federal Reserve Rate Decisions & Your Cash: What a 3.75%–4.25% Regime Means for Real HYSA Yield",
     headline: "Federal Reserve Rate Shifts & Your Cash: Real After-Tax HYSA Purchasing Power in 2025–2026",
@@ -1860,7 +1732,7 @@ const RAW_ARTICLES: NewsArticle[] = [
     author: RESEARCH_DESK_AUTHOR,
     primarySource: {
       name: "IRS Form 1099-K Guidance & Fact Sheet FS-2025-08 (OBBBA Threshold Reinstatement)",
-      url: "https://www.irs.gov/tax-professionals/understanding-your-form-1099-k",
+      url: "https://www.irs.gov/businesses/understanding-your-form-1099-k",
     },
     image: "https://taxestimator.online/news/irs-form-1099k-threshold-rules-guide/opengraph-image",
     visual: {

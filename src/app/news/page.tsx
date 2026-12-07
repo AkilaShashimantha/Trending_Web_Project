@@ -106,10 +106,10 @@ export default function NewsHubPage() {
             <span>Launch Tax Calculator</span>
           </Link>
           <Link
-            href="/tools/freelance-tax-estimator/california"
+            href="/tools/freelance-tax-estimator#flagship-state-guides"
             className="inline-flex items-center gap-1.5 rounded-lg border border-[#DCDCD2] bg-white px-3.5 py-2.5 text-xs font-semibold text-slate-700 hover:bg-[#F4F4F0] hover:text-slate-900 transition shadow-xs"
           >
-            <span>50-State Directory &rarr;</span>
+            <span>State Tax Guides &rarr;</span>
           </Link>
         </div>
       </div>

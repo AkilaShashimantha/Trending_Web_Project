@@ -15,12 +15,12 @@ describe("Security and Privacy Configuration", () => {
     );
 
     // Required headers
-    expect(headerMap.get("X-Frame-Options")).toBe("DENY");
+    expect(headerMap.get("X-Frame-Options")).toBe("SAMEORIGIN");
     expect(headerMap.get("X-Content-Type-Options")).toBe("nosniff");
     expect(headerMap.get("Referrer-Policy")).toBe("strict-origin-when-cross-origin");
     expect(headerMap.get("Strict-Transport-Security")).toContain("max-age=63072000");
     expect(headerMap.get("Permissions-Policy")).toContain("camera=()");
-    expect(headerMap.get("Permissions-Policy")).toContain("browsing-topics=()");
+    expect(headerMap.get("Permissions-Policy")).not.toContain("browsing-topics=()");
     expect(headerMap.get("X-DNS-Prefetch-Control")).toBe("on");
     expect(headerMap.get("X-XSS-Protection")).toBe("1; mode=block");
     expect(headerMap.get("Cross-Origin-Opener-Policy")).toBe("same-origin-allow-popups");
@@ -33,11 +33,39 @@ describe("Security and Privacy Configuration", () => {
     expect(csp).toContain("*.googlesyndication.com");
     expect(csp).toContain("*.doubleclick.net");
     expect(csp).toContain("*.googleadservices.com");
+    expect(csp).toContain("*.adtrafficquality.google");
+    expect(csp).toContain("*.gstatic.com");
     expect(csp).toContain("vitals.vercel-insights.com");
     expect(csp).toContain("va.vercel-scripts.com");
-    expect(csp).toContain("frame-ancestors 'none'");
+    expect(csp).toContain("frame-ancestors 'self' https://adsense.google.com https://*.google.com");
     expect(csp).toContain("object-src 'none'");
     expect(csp).toContain("base-uri 'self'");
+  });
+
+  it("configures permanent redirects, ads.txt, custom 404 page, and valid state agency fallbacks", async () => {
+    expect(nextConfig.redirects).toBeDefined();
+    const redirects = await nextConfig.redirects!();
+    expect(redirects).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          source: "/news/2025-2026-irs-tax-brackets-freelancers",
+          destination: "/news/2026-irs-tax-brackets-standard-deduction-freelancers",
+          permanent: true,
+        }),
+      ])
+    );
+
+    const adsTxtPath = path.join(process.cwd(), "public", "ads.txt");
+    expect(fs.existsSync(adsTxtPath)).toBe(true);
+    const adsTxt = fs.readFileSync(adsTxtPath, "utf8");
+    expect(adsTxt).toContain("google.com, pub-3164350596356343, DIRECT, f08c47fec0942fa0");
+
+    const notFoundPath = path.join(process.cwd(), "src", "app", "not-found.tsx");
+    expect(fs.existsSync(notFoundPath)).toBe(true);
+
+    const stateEnginePath = path.join(process.cwd(), "src", "lib", "engines", "stateTaxEngine.ts");
+    const stateEngineSrc = fs.readFileSync(stateEnginePath, "utf8");
+    expect(stateEngineSrc).not.toContain("https://www.tax.gov");
   });
 
   it("provides valid multi-resolution tab icon and iOS touch icon files", () => {
